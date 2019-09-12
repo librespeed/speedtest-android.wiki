@@ -8,14 +8,14 @@ The core is basically an HTTP client implemented using only Sockets, Threads and
 
 This chapter will be divided into the following sections:
 
-* __`base` package__: handles HTTP/HTTPS connection creation and provides functions to interact with an HTTP server
-* __`getIP` package__: implements IP and ISP info fetching
-* __`download` package__: implementation of the streams used for the download test
-* __`upload` package__: implementation of the streams used for the upload test
-* __`ping` package__: implementation of a "ping stream" used for the ping+jitter test and the server selector
-* __`telemetry` package__: implements telemetry sender
-* __`serverSelector` package__: implements the automatic server selection process
-* __`log` package__: a simple logger used to collect telemetry
-* __`config` package__: configuration for the speedtest and the telemetry
-* __`worker` package__: implements the speedtest
-* __`Speedtest` class__: wraps everything up
+* [__`base` package__](https://github.com/adolfintel/speedtest-android/wiki/base-package): handles HTTP/HTTPS connection creation and provides functions to interact with an HTTP server
+* [__`getIP` package__](https://github.com/adolfintel/speedtest-android/wiki/getIP-package): implements IP and ISP info fetching
+* [__`download` package__](https://github.com/adolfintel/speedtest-android/wiki/download-package): implementation of the streams used for the download test
+* [__`upload` package__](https://github.com/adolfintel/speedtest-android/wiki/upload-package): implementation of the streams used for the upload test
+* [__`ping` package__](https://github.com/adolfintel/speedtest-android/wiki/ping-package): implementation of a "ping stream" used for the ping+jitter test and the server selector
+* [__`telemetry` package__](https://github.com/adolfintel/speedtest-android/wiki/telemetry-package): implements telemetry sender
+* [__`serverSelector` package__](https://github.com/adolfintel/speedtest-android/wiki/serverSelector-package): implements the automatic server selection process
+* [__`log` package__](https://github.com/adolfintel/speedtest-android/wiki/log-package): a simple logger used to collect telemetry
+* [__`config` package__](https://github.com/adolfintel/speedtest-android/wiki/config-package): configuration for the speedtest and the telemetry
+* [__`worker` package__](https://github.com/adolfintel/speedtest-android/wiki/worker-package): implements the speedtest
+* [__`Speedtest` class__](https://github.com/adolfintel/speedtest-android/wiki/Speedtest-class): wraps everything up
