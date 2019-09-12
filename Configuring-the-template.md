@@ -156,7 +156,7 @@ Here's a list of all the test parameters. All parameters are optional. Do not ch
 * __`"useMebibits"`__: If set to true, the download and upload speeds will be measured in mebibits instead of megabits
     * Default: `false`
 * __`"test_order"`__: The order in which tests are performed. Each character in this string represents a test. Tests can only be run once
-    * Default: `"IP_D_U"
+    * Default: `"IP_D_U"`
     * `I`: IP address and ISP information
     * `P`: Ping+jitter test
     * `D`: Download test
