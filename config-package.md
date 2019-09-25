@@ -13,7 +13,7 @@ To instantiate with custom settings:
 public SpeedtestConfig(int dl_ckSize, int ul_ckSize, int dl_parallelStreams, int ul_parallelStreams, int dl_streamDelay, int ul_streamDelay, double dl_graceTime, double ul_graceTime, int dl_connectTimeout, int dl_soTimeout, int ul_connectTimeout, int ul_soTimeout, int ping_connectTimeout, int ping_soTimeout, int dl_recvBuffer, int dl_sendBuffer, int ul_recvBuffer, int ul_sendBuffer, int ping_recvBuffer, int ping_sendBuffer, String errorHandlingMode, int time_dl_max, int time_ul_max, boolean time_auto, int count_ping, String telemetry_extra, double overheadCompensationFactor, boolean getIP_isp, String getIP_distance, boolean useMebibits, String test_order)
 ```
 
-A description for each of these arguments is provided in the [Advanced configuration section](https://github.com/adolfintel/speedtest-android/wiki/Configuring-the-template#optional-advanced-configuration).
+A description for each of these arguments is provided in the [Advanced configuration section](https://github.com/librespeed/speedtest-android/wiki/Configuring-the-template#optional-advanced-configuration).
 
 SpeedtestConfig can also be instantiated from a JSON object with the same fields.
 
@@ -49,7 +49,7 @@ To instantiate with custom settings:
 public TelemetryConfig(String telemetryLevel, String server, String path, String shareURL)
 ```
 
-A description for each of these arguments is provided in the [Telemetry and results sharing section](https://github.com/adolfintel/speedtest-android/wiki/Configuring-the-template#telemetry-and-results-sharing).
+A description for each of these arguments is provided in the [Telemetry and results sharing section](https://github.com/librespeed/speedtest-android/wiki/Configuring-the-template#telemetry-and-results-sharing).
 
 TelemetryConfig can also be instantiated from a JSON object with the same fields.
 
