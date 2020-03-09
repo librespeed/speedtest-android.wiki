@@ -68,6 +68,12 @@ TestPoint[] servers=new TestPoint[]{
 st.addTestPoints(servers);
 ```
 
+If you want to load the servers from an URL instead, use:
+```java
+st.loadServerList(url)
+```
+__Important__: This function is blocking and must not be called from the UI thread.
+
 These are the same settings mentioned in the Adding your test points section.
 
 ##### Server selection
